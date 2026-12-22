@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Логотип SavedDo (вектор из ico.svg 600×600): плашка, внутренний контур и галочка. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="600"
+    android:viewportHeight="600">
+    <path android:fillColor="@color/logo_bg" android:pathData="M467.018,20H132.982C70.584,20 20,73.3942 20,139.259V460.741C20,526.606 70.584,580 132.982,580H467.018C529.416,580 580,526.606 580,460.741V139.259C580,73.3942 529.416,20 467.018,20Z" />
+    <!-- Внутренняя обводка: stroke 20 обрезается по контуру, видимая толщина 10 -->
+    <group>
+        <clip-path android:pathData="M449.123,50H150.877C95.1643,50 50,97.6734 50,156.481V443.519C50,502.327 95.1643,550 150.877,550H449.123C504.836,550 550,502.327 550,443.519V156.481C550,97.6734 504.836,50 449.123,50Z" />
+        <path android:strokeColor="@color/logo_frame" android:strokeWidth="20" android:pathData="M449.123,50H150.877C95.1643,50 50,97.6734 50,156.481V443.519C50,502.327 95.1643,550 150.877,550H449.123C504.836,550 550,502.327 550,443.519V156.481C550,97.6734 504.836,50 449.123,50Z" />
+    </group>
+    <group android:rotation="45" android:pivotX="426.54" android:pivotY="140">
+        <path android:fillColor="@color/logo_mark" android:pathData="M451.54,140H505.743A25,25 0,0 1 530.743,165V464.004A25,25 0,0 1 505.743,489.004H451.54A25,25 0,0 1 426.54,464.004V165A25,25 0,0 1 451.54,140Z" />
+    </group>
+    <group android:rotation="45" android:pivotX="351.154" android:pivotY="215.386">
+        <path android:fillColor="@color/logo_mark" android:pathData="M356.154,215.386H450.357A5,5 0,0 1 455.357,220.386V345.808A5,5 0,0 1 450.357,350.808H356.154A5,5 0,0 1 351.154,345.808V220.386A5,5 0,0 1 356.154,215.386Z" />
+    </group>
+    <group android:rotation="-44.8098" android:pivotX="99" android:pivotY="306.451">
+        <path android:fillColor="@color/logo_mark" android:pathData="M124,306.451H178.203A25,25 0,0 1 203.203,331.451V382.428A25,25 0,0 1 178.203,407.428H124A25,25 0,0 1 99,382.428V331.451A25,25 0,0 1 124,306.451Z" />
+    </group>
+    <group android:rotation="-44.8098" android:pivotX="140.561" android:pivotY="348.289">
+        <path android:fillColor="@color/logo_mark" android:pathData="M145.561,348.289H239.764A5,5 0,0 1 244.764,353.289V386.036A5,5 0,0 1 239.764,391.036H145.561A5,5 0,0 1 140.561,386.036V353.289A5,5 0,0 1 145.561,348.289Z" />
+    </group>
+    <group android:rotation="-44.8098" android:pivotX="179.757" android:pivotY="385.903">
+        <path android:fillColor="@color/logo_mark" android:pathData="M184.757,385.903H278.96A5,5 0,0 1 283.96,390.903V432.646A5,5 0,0 1 278.96,437.646H184.757A5,5 0,0 1 179.757,432.646V390.903A5,5 0,0 1 184.757,385.903Z" />
+    </group>
+</vector>

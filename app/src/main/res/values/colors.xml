@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#111113</color>
+    <color name="surface">#25262B</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E909A</color>
+    <color name="text_tertiary">#636570</color>
+    <color name="text_done">#6E707A</color>
+    <color name="text_syntax">#636570</color>
+    <color name="tag_bg">#2D2E35</color>
+    <color name="tag_text">#B4B6C2</color>
+    <color name="divider">#2A2B32</color>
+    <color name="accent">#4B6BFF</color>
+    <color name="status_overdue">#F43F63</color>
+    <color name="status_sync">#1FA85B</color>
+    <color name="status_starred">#F43F63</color>
+    <color name="star_inactive">#4A4C56</color>
+    <color name="ic_bg">#0D111A</color>
+    <!-- Логотип приложения (ic_app_logo / ic_launcher) -->
+    <color name="logo_bg">#0D111A</color>
+    <color name="logo_frame">#C5C6C5</color>
+    <color name="logo_mark">#E3E3E3</color>
+</resources>

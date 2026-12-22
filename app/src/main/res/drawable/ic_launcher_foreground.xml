@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Передний план адаптивной иконки: галочка логотипа в безопасной зоне 66dp, без фона. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.13" android:scaleY="0.13" android:translateX="15.00" android:translateY="15.00">
+        <group android:rotation="45" android:pivotX="426.54" android:pivotY="140">
+            <path android:fillColor="@color/logo_mark" android:pathData="M451.54,140H505.743A25,25 0,0 1 530.743,165V464.004A25,25 0,0 1 505.743,489.004H451.54A25,25 0,0 1 426.54,464.004V165A25,25 0,0 1 451.54,140Z" />
+        </group>
+        <group android:rotation="45" android:pivotX="351.154" android:pivotY="215.386">
+            <path android:fillColor="@color/logo_mark" android:pathData="M356.154,215.386H450.357A5,5 0,0 1 455.357,220.386V345.808A5,5 0,0 1 450.357,350.808H356.154A5,5 0,0 1 351.154,345.808V220.386A5,5 0,0 1 356.154,215.386Z" />
+        </group>
+        <group android:rotation="-44.8098" android:pivotX="99" android:pivotY="306.451">
+            <path android:fillColor="@color/logo_mark" android:pathData="M124,306.451H178.203A25,25 0,0 1 203.203,331.451V382.428A25,25 0,0 1 178.203,407.428H124A25,25 0,0 1 99,382.428V331.451A25,25 0,0 1 124,306.451Z" />
+        </group>
+        <group android:rotation="-44.8098" android:pivotX="140.561" android:pivotY="348.289">
+            <path android:fillColor="@color/logo_mark" android:pathData="M145.561,348.289H239.764A5,5 0,0 1 244.764,353.289V386.036A5,5 0,0 1 239.764,391.036H145.561A5,5 0,0 1 140.561,386.036V353.289A5,5 0,0 1 145.561,348.289Z" />
+        </group>
+        <group android:rotation="-44.8098" android:pivotX="179.757" android:pivotY="385.903">
+            <path android:fillColor="@color/logo_mark" android:pathData="M184.757,385.903H278.96A5,5 0,0 1 283.96,390.903V432.646A5,5 0,0 1 278.96,437.646H184.757A5,5 0,0 1 179.757,432.646V390.903A5,5 0,0 1 184.757,385.903Z" />
+        </group>
+    </group>
+</vector>

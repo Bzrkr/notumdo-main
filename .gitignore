@@ -1,0 +1,28 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.info/
+
+# Keystore files
+*.keystore
+*.jks
+
+# Release signing
+signing.properties
+keystore.properties
+
+# Android build outputs
+app/build/
+*.apk
+*.aab
+*.ap_
+
+# Gradle
+.gradle/
+gradle.properties
+
+# OS
+.DS_Store
+Thumbs.db

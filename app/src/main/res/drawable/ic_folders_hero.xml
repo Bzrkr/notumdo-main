@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="76dp"
+    android:height="64dp"
+    android:viewportWidth="76"
+    android:viewportHeight="64">
+    <!-- Задняя стенка папки с вкладкой -->
+    <path
+        android:fillColor="#3F5BD8"
+        android:pathData="M10,6H28A4,4 0,0 1,31.4 7.9L34,12H66A4,4 0,0 1,70 16V54A4,4 0,0 1,66 58H10A4,4 0,0 1,6 54V10A4,4 0,0 1,10 6Z" />
+    <!-- Цветные листы-списки -->
+    <path
+        android:fillColor="#F2C14E"
+        android:pathData="M18,9H32A2,2 0,0 1,34 11V26H16V11A2,2 0,0 1,18 9Z" />
+    <path
+        android:fillColor="#A47CF6"
+        android:pathData="M36,7H50A2,2 0,0 1,52 9V26H34V9A2,2 0,0 1,36 7Z" />
+    <path
+        android:fillColor="#EE6B78"
+        android:pathData="M54,11H62A2,2 0,0 1,64 13V26H52V13A2,2 0,0 1,54 11Z" />
+    <!-- Передняя стенка -->
+    <path
+        android:fillColor="#6E8FFF"
+        android:pathData="M9,20H67A4,4 0,0 1,71 24V55A5,5 0,0 1,66 60H10A5,5 0,0 1,5 55V24A4,4 0,0 1,9 20Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CCDAFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M14,31H38M14,38H30" />
+</vector>
